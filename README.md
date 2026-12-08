@@ -43,7 +43,7 @@ Contrail is built from source. You need macOS 13 Ventura or later and the Xcode 
 Tools (`xcode-select --install`). Full Xcode is not needed.
 
 ```sh
-git clone https://github.com/<your-username>/contrail.git
+git clone https://github.com/hrajabali/contrail.git
 cd contrail
 ./build.sh --install
 ```
